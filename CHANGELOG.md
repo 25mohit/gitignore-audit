@@ -2,6 +2,10 @@
 
 Versions follow [semantic versioning](https://semver.org/).
 
+## Unreleased
+
+- Warn for staged `.env.local`, `.env.development`, `.env.production` and `.env.staging` files without warning on environment templates.
+
 ## 0.1.0 - 2026-12-26
 
 First release.
